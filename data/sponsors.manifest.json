@@ -1,21 +1,21 @@
 {
   "country_counts": {
-    "Netherlands": 12925,
-    "United Kingdom": 125473
+    "Netherlands": 13079,
+    "United Kingdom": 125294
   },
-  "dataset_sha256": "aee454c84157cd3e19779369470c8a99e2d28a4e757ba17f770d95a61491a205",
+  "dataset_sha256": "56afae44e0e22c8f5fff511252b56681fc4e0411c579b77520a3a229422b94dd",
   "format": "career-radar-sponsor-registry/v1",
-  "generated_at": "2026-08-24T17:44:03.061919Z",
-  "record_count": 138398,
+  "generated_at": "2026-11-30T21:38:59.099142Z",
+  "record_count": 138373,
   "sources": [
     {
-      "input_sha256": "cb4384816a3e0b0c6e395e25d9801eeca07b59f553a90be275acf5ec0bfc338c",
-      "publication_page_sha256": "88b804672b0300ce32f81041e8179cc072ad70fd1792377f3f653cb93e8315d6",
-      "resolved_url": "https://assets.publishing.service.gov.uk/media/6a8c1d5ddba67049905daa17/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-08-24.csv",
+      "input_sha256": "afac9d662dbcdf65bcc24a5727e8b97da6eee5269f59114724593801b0ac42ac",
+      "publication_page_sha256": "1326ea62061c0413c1b2b7767c4e4054f4c0ee316b086c43670cefa7f7bd0ef1",
+      "resolved_url": "https://assets.publishing.service.gov.uk/media/6b0d3baec29db7468056c1fa/SP_-_Worker_and_Temporary_Worker_Web_Register_-_2026-11-30.csv",
       "url": "https://www.gov.uk/government/publications/register-of-licensed-sponsors-workers"
     },
     {
-      "input_sha256": "44cca4c3c32c83d9f82c0d4642a0013c057c74c50de2444a4af8bd580cf7cbdd",
+      "input_sha256": "d7bdc997e1402dd7200f049ed77581331e07ed8b791275969598ba83b135a7d3",
       "resolved_url": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work",
       "url": "https://ind.nl/en/public-register-recognised-sponsors/public-register-work"
     }
