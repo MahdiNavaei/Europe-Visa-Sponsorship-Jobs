@@ -1,0 +1,55 @@
+{
+  "archive_sha256": "fa30bfda5281cd342d4338d5eae062f8154f3e295937a61c10abe35d889614c1",
+  "archive_size": 404041555,
+  "chunk_size": 50331648,
+  "chunks": [
+    {
+      "name": "daily.sqlite.gz.part-000",
+      "sha256": "c194b4ec89495202cee0dd3ad32384e39147e7d8be5107f2502f142831638c77",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-001",
+      "sha256": "41654b764fe095ac7a54e67168e849c6ef8a7be1c02a7ad3e7a5355a279bdc4b",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-002",
+      "sha256": "8a35f04ef002557e46b8977e09ecc181a32664ee49b86b36460149b70d3049ca",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-003",
+      "sha256": "a489f1b5e5f7a03bd63c2895381212bdc2237920295e71c36709e8d7a08861f1",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-004",
+      "sha256": "5a246fec9b23bee70574d7c29d39429aeb132f7940c969d11ff90656463d671d",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-005",
+      "sha256": "642131fc60e51eabae880d5069bdd163a9857e455f8d482b716b6ceed2688d89",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-006",
+      "sha256": "c0108383e30aaa1a3dafc41c5093835c4c5fb4822640aceb31856b41bb765093",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-007",
+      "sha256": "4c5bf87ed9c7c811f16666c9f1c411abcb8aa50ac64908869eedf7dd92e548ec",
+      "size": 50331648
+    },
+    {
+      "name": "daily.sqlite.gz.part-008",
+      "sha256": "575a062cacd108f4546a75082d70a206b0524a903336c6c72ce20c847077b4ee",
+      "size": 1388371
+    }
+  ],
+  "compression": "gzip",
+  "format": "career-radar-branch-state-v1",
+  "source_size": 2388082688
+}
